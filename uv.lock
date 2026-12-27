@@ -41,7 +41,7 @@ python-basics = [
 [package.metadata]
 requires-dist = [
     { name = "cas-visualizer", specifier = ">=0.2.0,<0.3" },
-    { name = "dakoda-core", specifier = ">=0.1.0,<0.3" },
+    { name = "dakoda-core", specifier = ">=0.2.0,<0.3" },
     { name = "ipykernel" },
     { name = "ipywidgets", specifier = ">=8" },
     { name = "itables", specifier = ">=2.4.2,<3" },
@@ -610,7 +610,7 @@ wheels = [
 
 [[package]]
 name = "dakoda-core"
-version = "0.1.0"
+version = "0.2.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "dkpro-cassis" },
@@ -618,9 +618,9 @@ dependencies = [
     { name = "requests" },
     { name = "xsdata" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/9e/92/6875121743e58a4a9d854a6952ddc2698e82aae58da10857ebbd6ae9dd4b/dakoda_core-0.1.0.tar.gz", hash = "sha256:b43aa8c78cc5c8f66e1d417d1c84d0a68dbed095e8edce4f4e7e24b0eace980e", size = 450037, upload-time = "2026-06-09T09:45:20.811Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/0a/f4/5dc9ec609120243e04072710ca215df1ac6f3405d14e01f3900e3c081a17/dakoda_core-0.2.0.tar.gz", hash = "sha256:b465411231c60dadbee2967753f1c27157448478f00e05f89bc6f9b26522d0e4", size = 454717, upload-time = "2026-12-27T20:22:45.003Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/cb/f8/3d90e2ca57ff6a84e2becce23d4a5b286fc67b538bc464eb20e9973aae5e/dakoda_core-0.1.0-py3-none-any.whl", hash = "sha256:173c045d0372e9428bd355727d422f607de4899eb13b7fa08842bf23e47ad4df", size = 451102, upload-time = "2026-06-09T09:45:19.117Z" },
+    { url = "https://files.pythonhosted.org/packages/8c/1e/4d24a17ec0c62010ae732903c4ee5d2ef33d7db21ffe1f025332d4a83f59/dakoda_core-0.2.0-py3-none-any.whl", hash = "sha256:c07e1765a23dde075e99fdf454a53ff7b443726861262628a49f280f83e3cd3d", size = 454858, upload-time = "2026-12-27T20:22:43.476Z" },
 ]
 
 [[package]]

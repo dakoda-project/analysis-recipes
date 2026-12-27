@@ -7,7 +7,7 @@ readme = "README.md"
 requires-python = ">=3.11,<3.14"
 dependencies = [
     "cas-visualizer>=0.2.0,<0.3",
-    "dakoda-core>=0.1.0,<0.3",
+    "dakoda-core>=0.2.0,<0.3",
     "ipykernel",
     "ipywidgets>=8",
     "itables>=2.4.2,<3",
