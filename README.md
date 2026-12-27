@@ -4,57 +4,44 @@ A collection of analysis recipes for corpus linguistics research using the Dakod
 
 ## Requirements
 
-- Python 3.11+
-- Poetry (for dependency management)
-- The `dakoda-core` package installed locally (see Installation section)
+- Python 3.11 to 3.13
+- [uv](https://docs.astral.sh/uv/getting-started/installation/) (recommended) or pip
 
 ## Installation
 
-### Prerequisites
-
-Ensure you have the `dakoda-core` package available locally. The project expects it at `../dakoda-core/` relative to this repository.
+### With uv (recommended)
 
 ```bash
-# Clone the necessary dependencies if not already present
-cd ..
-git clone <dakoda-core-repo-url>
-cd analysis-recipes
+uv sync
 ```
 
-### Setting up the project
+This creates a virtual environment in `.venv` with the exact versions from `uv.lock`.
+For the notebooks in `python_basics/`, use `uv sync --extra python-basics`.
 
-1. **Install dependencies using Poetry:**
-   ```bash
-   poetry install
-   ```
-
-2. **Activate the Poetry environment:**
-   ```bash
-   poetry shell
-   ```
-
-3. **Or run commands within the environment without activating:**
-   ```bash
-   poetry run jupyter notebook
-   ```
-
-### Alternative: pip installation
-
-If you prefer to use pip, you can install the project in development mode:
+### With pip
 
 ```bash
-pip install -e .
+python -m venv .venv
+source .venv/bin/activate   # Windows: .venv\Scripts\activate
+pip install .               # with python_basics: pip install ".[python-basics]"
 ```
 
-Note: You may need to install `dakoda-core` separately if pip install fails due to the local path dependency.
+### Using a local version of dakoda-core
+
+By default, the published `dakoda-core` from PyPI is used. To try the notebooks with a
+local checkout next to this repository, without changing any project files:
+
+```bash
+uv run --with-editable ../dakoda-core jupyter lab
+```
 
 ## Usage
 
-Launch Jupyter to access the analysis notebooks:
-
 ```bash
-poetry run jupyter notebook
+uv run jupyter lab
 ```
+
+With pip, activate the environment and run `jupyter lab`.
 
 The available recipes are organized by topic:
 - **1-x**: Corpus basics and data exploration
