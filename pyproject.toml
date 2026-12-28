@@ -1,40 +1,36 @@
-[tool.poetry]
+[project]
 name = "analysis-recipes"
 version = "0.1.0"
 description = "Analysis recipes for corpus linguistics research using Dakoda"
-authors = ["Dakoda Team"]
+authors = [{ name = "Dakoda Team" }]
 readme = "README.md"
-packages = [
-    {include = "analysis_recipes"}
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "cas-visualizer>=0.2.0,<0.3",
+    "dakoda-core>=0.2.0,<0.3",
+    "ipykernel",
+    "ipywidgets>=8",
+    "itables>=2.4.2,<3",
+    "jupyterlab>=4.5.7,<5",
+    "matplotlib",
+    "pandas",
+    "polars>=1.44.0,<2",
+    "pyarrow>=25.0.1",
+    "seaborn>=0.13.2,<0.14",
+    "textstat>=0.7.3,<0.8",
 ]
 
-[tool.poetry.dependencies]
-python = ">=3.11,<3.14"
-jupyter = "1.1.1"
-notebook = "6.5.7"
-jupyter-core = ">=5.0"
-jupyter-client = ">=5.3,<8"
-jupyter_contrib_nbextensions = "0.7.0"
-jupyterlab = "^4.5.7"
-itables = "^2.4.2"
-polars = "^1.30.0"
-cas-visualizer = "^0.2.0"
-dkpro-cassis = "^0.11.1"
-dakoda-core = "^0.1.0"
-#py_lift = {path = "../../linguistic-features-in-text/py_lift/", develop = true}
-xsdata = "22.12"
-textstat = "^0.7.3"
-seaborn = "^0.13.2"
-spacy = "3.8.7"
-
-[tool.poetry.extras]
-dev = []
+[project.optional-dependencies]
+# only needed for the notebooks in python_basics/
+python-basics = ["nltk", "wikipedia"]
 
 [build-system]
-requires = ["poetry-core"]
-build-backend = "poetry.core.masonry.api"
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
 
-[tool.pytest.ini_options]
-pythonpath = [
-  "."
-]
+# This repo is a collection of notebooks, there is no Python package to install.
+[tool.setuptools]
+py-modules = []
+
+[tool.uv]
+package = false
