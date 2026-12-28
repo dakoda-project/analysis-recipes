@@ -4,7 +4,7 @@ A collection of analysis recipes for corpus linguistics research using the [DAKO
 
 ## Requirements
 
-- Python 3.11 to 3.13
+- Python 3.11 (3.11.5 or newer) to 3.13
 - [uv](https://docs.astral.sh/uv/getting-started/installation/) (recommended) or pip
 
 ## Installation
