@@ -6,18 +6,21 @@ authors = [{ name = "Dakoda Team" }]
 readme = "README.md"
 requires-python = ">=3.11.5,<3.14"
 dependencies = [
-    "cas-visualizer>=0.2.0,<0.3",
+    # 0.x releases may change the API, so these two stay on one minor version
+    "cas-visualizer>=0.3.1,<0.4",
     "dakoda-core>=0.2.0,<0.3",
-    "ipykernel",
+    "ipykernel>=6.29",
     "ipywidgets>=8",
-    "itables>=2.4.2,<3",
-    "jupyterlab>=4.5.7,<5",
-    "matplotlib",
-    "pandas",
-    "polars>=1.44.0,<2",
-    "pyarrow>=25.0.1",
-    "seaborn>=0.13.2,<0.14",
-    "textstat>=0.7.3,<0.8",
+    "itables>=2.4.2",
+    "jupyterlab>=4",
+    "matplotlib>=3.8",
+    "pandas>=2.2",
+    # dakoda-core currently requires polars<2
+    "polars>=1.30",
+    # needed by polars for to_pandas()
+    "pyarrow>=16",
+    "seaborn>=0.13.2",
+    "textstat>=0.7.7",
 ]
 
 [project.optional-dependencies]
