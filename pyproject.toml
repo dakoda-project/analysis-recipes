@@ -4,10 +4,10 @@ version = "0.1.0"
 description = "Analysis recipes for corpus linguistics research using Dakoda"
 authors = [{ name = "Dakoda Team" }]
 readme = "README.md"
-requires-python = ">=3.11.5,<3.14"
+requires-python = ">=3.11.5,<3.15"
 dependencies = [
     # 0.x releases may change the API, so these two stay on one minor version
-    "cas-visualizer>=0.3.1,<0.4",
+    "cas-visualizer>=0.3.2,<0.4",
     "dakoda-core>=0.3.0,<0.4",
     "ipykernel>=6.29",
     "ipywidgets>=8",
